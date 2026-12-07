@@ -1,0 +1,117 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "RoDule"
+    },
+    "description": {
+      "en-US": "RoDule, Matteo's shift app, straight from its own builds."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "1a1662a420883d636fefbcc5c052338dfb5b3fb31306ece5679c4db32ef77c9b",
+        "size": 948
+      }
+    },
+    "address": "https://raw.githubusercontent.com/MatteoFX1/rodule-fdroid/main/repo",
+    "timestamp": 1796627776000,
+    "categories": {
+      "Time": {
+        "name": {
+          "en-US": "Time"
+        }
+      }
+    }
+  },
+  "packages": {
+    "app.rodule": {
+      "metadata": {
+        "added": 1796627771000,
+        "categories": [
+          "Time"
+        ],
+        "lastUpdated": 1796627771000,
+        "license": "Proprietary",
+        "authorName": "Matteo",
+        "name": {
+          "en-US": "RoDule"
+        },
+        "summary": {
+          "en-US": "Agency booking texts turned into shifts, leave times and hours"
+        },
+        "description": {
+          "en-US": "RoDule reads your RoRo booking texts and turns them into shifts on their own:\nnew bookings, time or site changes and cancellations. It tells you when to\nleave so you arrive early, starts a timer at the shift start, and keeps a\nweekly log of paid hours.\n\nNo account and no server. Works without Google Play Services."
+        },
+        "preferredSigner": "6606888ae43994204660ebdf125d0bcc4fe7eb4f6cb3e78597acedec06dd24b7"
+      },
+      "versions": {
+        "c1404fad993bda75ff121e29f29c27e17b650203f374f7776c6d2a2c9cce0062": {
+          "added": 1796627771000,
+          "file": {
+            "name": "/app.rodule_100.apk",
+            "sha256": "c1404fad993bda75ff121e29f29c27e17b650203f374f7776c6d2a2c9cce0062",
+            "size": 3249359
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.1.0",
+            "versionCode": 100,
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "6606888ae43994204660ebdf125d0bcc4fe7eb4f6cb3e78597acedec06dd24b7"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.RECEIVE_SMS"
+              },
+              {
+                "name": "android.permission.READ_SMS"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.USE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.SCHEDULE_EXACT_ALARM",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_BACKGROUND_LOCATION"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "app.rodule.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

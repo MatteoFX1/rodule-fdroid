@@ -1,0 +1,13 @@
+Categories:
+  - Time
+License: Proprietary
+AuthorName: Matteo
+Name: RoDule
+Summary: Agency booking texts turned into shifts, leave times and hours
+Description: |-
+  RoDule reads your RoRo booking texts and turns them into shifts on their own:
+  new bookings, time or site changes and cancellations. It tells you when to
+  leave so you arrive early, starts a timer at the shift start, and keeps a
+  weekly log of paid hours.
+
+  No account and no server. Works without Google Play Services.
