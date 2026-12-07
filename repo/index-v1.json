@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796627776000,
+    "timestamp": 1796636899000,
     "version": 20002,
     "name": "RoDule",
     "icon": "icon.png",
@@ -17,18 +17,88 @@
       "categories": [
         "Time"
       ],
-      "suggestedVersionCode": "100",
+      "suggestedVersionCode": "101",
       "description": "RoDule reads your RoRo booking texts and turns them into shifts on their own:\nnew bookings, time or site changes and cancellations. It tells you when to\nleave so you arrive early, starts a timer at the shift start, and keeps a\nweekly log of paid hours.\n\nNo account and no server. Works without Google Play Services.",
       "license": "Proprietary",
       "name": "RoDule",
       "summary": "Agency booking texts turned into shifts, leave times and hours",
       "added": 1796627771000,
       "packageName": "app.rodule",
-      "lastUpdated": 1796627771000
+      "lastUpdated": 1796636893000
     }
   ],
   "packages": {
     "app.rodule": [
+      {
+        "added": 1796636893000,
+        "apkName": "app.rodule_101.apk",
+        "hash": "34cf001d6c30bcded7ec171c184bf1395d72d57740677e6acd867d1b6a629e30",
+        "hashType": "sha256",
+        "minSdkVersion": 29,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "app.rodule",
+        "sig": "dd0c6fb2372c4bc6032746e26ebe0ef7",
+        "signer": "6606888ae43994204660ebdf125d0bcc4fe7eb4f6cb3e78597acedec06dd24b7",
+        "size": 3249355,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.RECEIVE_SMS",
+            null
+          ],
+          [
+            "android.permission.READ_SMS",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.USE_EXACT_ALARM",
+            null
+          ],
+          [
+            "android.permission.SCHEDULE_EXACT_ALARM",
+            32
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_FINE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_BACKGROUND_LOCATION",
+            null
+          ],
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "app.rodule.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 101,
+        "versionName": "0.1.1"
+      },
       {
         "added": 1796627771000,
         "apkName": "app.rodule_100.apk",
