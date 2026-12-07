@@ -14,7 +14,7 @@
       }
     },
     "address": "https://raw.githubusercontent.com/MatteoFX1/rodule-fdroid/main/repo",
-    "timestamp": 1796638865000,
+    "timestamp": 1796641075000,
     "categories": {
       "Time": {
         "name": {
@@ -30,7 +30,7 @@
         "categories": [
           "Time"
         ],
-        "lastUpdated": 1796638859000,
+        "lastUpdated": 1796641069000,
         "license": "Proprietary",
         "authorName": "Matteo",
         "name": {
@@ -45,6 +45,72 @@
         "preferredSigner": "6606888ae43994204660ebdf125d0bcc4fe7eb4f6cb3e78597acedec06dd24b7"
       },
       "versions": {
+        "0b8f58b3208b3b43d5681722192f6269adf6f83cff7e13f041bf9a9c46b85e62": {
+          "added": 1796641069000,
+          "file": {
+            "name": "/app.rodule_103.apk",
+            "sha256": "0b8f58b3208b3b43d5681722192f6269adf6f83cff7e13f041bf9a9c46b85e62",
+            "size": 3257134
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "0.1.3",
+            "versionCode": 103,
+            "usesSdk": {
+              "minSdkVersion": 29,
+              "targetSdkVersion": 35
+            },
+            "signer": {
+              "sha256": [
+                "6606888ae43994204660ebdf125d0bcc4fe7eb4f6cb3e78597acedec06dd24b7"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.RECEIVE_SMS"
+              },
+              {
+                "name": "android.permission.READ_SMS"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.USE_EXACT_ALARM"
+              },
+              {
+                "name": "android.permission.SCHEDULE_EXACT_ALARM",
+                "maxSdkVersion": 32
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.VIBRATE"
+              },
+              {
+                "name": "android.permission.ACCESS_FINE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_COARSE_LOCATION"
+              },
+              {
+                "name": "android.permission.ACCESS_BACKGROUND_LOCATION"
+              },
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "app.rodule.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
         "8937647e3086c0ae5577ed6bc38bbf03a88cc64037e6979ec3f0efa64a5d77cf": {
           "added": 1796638859000,
           "file": {
@@ -127,72 +193,6 @@
             ],
             "versionName": "0.1.1",
             "versionCode": 101,
-            "usesSdk": {
-              "minSdkVersion": 29,
-              "targetSdkVersion": 35
-            },
-            "signer": {
-              "sha256": [
-                "6606888ae43994204660ebdf125d0bcc4fe7eb4f6cb3e78597acedec06dd24b7"
-              ]
-            },
-            "usesPermission": [
-              {
-                "name": "android.permission.RECEIVE_SMS"
-              },
-              {
-                "name": "android.permission.READ_SMS"
-              },
-              {
-                "name": "android.permission.POST_NOTIFICATIONS"
-              },
-              {
-                "name": "android.permission.USE_EXACT_ALARM"
-              },
-              {
-                "name": "android.permission.SCHEDULE_EXACT_ALARM",
-                "maxSdkVersion": 32
-              },
-              {
-                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
-              },
-              {
-                "name": "android.permission.VIBRATE"
-              },
-              {
-                "name": "android.permission.ACCESS_FINE_LOCATION"
-              },
-              {
-                "name": "android.permission.ACCESS_COARSE_LOCATION"
-              },
-              {
-                "name": "android.permission.ACCESS_BACKGROUND_LOCATION"
-              },
-              {
-                "name": "android.permission.INTERNET"
-              },
-              {
-                "name": "app.rodule.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-              }
-            ]
-          }
-        },
-        "c1404fad993bda75ff121e29f29c27e17b650203f374f7776c6d2a2c9cce0062": {
-          "added": 1796627771000,
-          "file": {
-            "name": "/app.rodule_100.apk",
-            "sha256": "c1404fad993bda75ff121e29f29c27e17b650203f374f7776c6d2a2c9cce0062",
-            "size": 3249359
-          },
-          "manifest": {
-            "nativecode": [
-              "arm64-v8a",
-              "armeabi-v7a",
-              "x86",
-              "x86_64"
-            ],
-            "versionName": "0.1.0",
-            "versionCode": 100,
             "usesSdk": {
               "minSdkVersion": 29,
               "targetSdkVersion": 35
