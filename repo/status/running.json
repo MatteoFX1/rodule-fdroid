@@ -10,15 +10,15 @@
     "--use-date-from-apk"
   ],
   "disabled": [],
-  "endTimestamp": 1796643631664,
+  "endTimestamp": 1796731687185,
   "failedBuilds": {},
   "fdroiddata": {
-    "commitId": "906037088bd173187d328233653bdff742aed1a1",
+    "commitId": "b158b582d785f4bcc979c59bfa96ab970cec8b91",
     "isDirty": false,
     "modifiedFiles": [],
     "untrackedFiles": [
       "config.yml",
-      "repo/app.rodule_104.apk"
+      "repo/app.rodule_200.apk"
     ]
   },
   "jarsigner": "/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin/jarsigner",
@@ -33,17 +33,17 @@
     "app.rodule"
   ],
   "stages": {
-    "archive_old_apks archive": 1796643622736,
-    "delete_disabled_builds": 1796643621118,
-    "index.make archive": 1796643622737,
-    "index.make repo": 1796643627217,
-    "prepare_apps archive": 1796643622736,
-    "prepare_apps repo": 1796643627215,
-    "process_apks": 1796643621118,
-    "read_added_date_from_all_apks": 1796643622735,
-    "remove_apks": 1796643622734,
-    "scan_repo_files": 1796643622734
+    "archive_old_apks archive": 1796731679573,
+    "delete_disabled_builds": 1796731678106,
+    "index.make archive": 1796731679574,
+    "index.make repo": 1796731683448,
+    "prepare_apps archive": 1796731679574,
+    "prepare_apps repo": 1796731683447,
+    "process_apks": 1796731678107,
+    "read_added_date_from_all_apks": 1796731679573,
+    "remove_apks": 1796731679572,
+    "scan_repo_files": 1796731679571
   },
-  "startTimestamp": 1796643620000,
+  "startTimestamp": 1796731677000,
   "subcommand": "update"
 }
