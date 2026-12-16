@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797426032000,
+    "timestamp": 1797429409000,
     "version": 20002,
     "name": "RoDule",
     "icon": "icon.png",
@@ -22,7 +22,7 @@
       "license": "Proprietary",
       "name": "RoDule",
       "summary": "Agency booking texts turned into shifts, leave times and hours",
-      "added": 1796846524000,
+      "added": 1797017830000,
       "packageName": "app.rodule",
       "lastUpdated": 1797426027000
     }
@@ -32,7 +32,7 @@
       {
         "added": 1797426027000,
         "apkName": "app.rodule_403.apk",
-        "hash": "f0cde925a85d2ed5c929e309254a2243e0469934ffaa229c5d743818e8d84780",
+        "hash": "522a4d3ac4e4591476e4f18ea2eb140e5ef2751d11b6bc8ddedfff9a60fe4ba8",
         "hashType": "sha256",
         "minSdkVersion": 29,
         "nativecode": [

@@ -1,28 +1,28 @@
 {
-  "/etc/issue.net": "Ubuntu 26.04.1 LTS",
   "antiFeatures": {},
-  "apksigner": "/usr/local/lib/android/sdk/build-tools/37.0.0/apksigner",
+  "apksigner": "/Users/matteoflorea/Library/Android/sdk/build-tools/36.0.0/apksigner",
   "archivePolicy0": [],
   "commandLine": [
-    "/home/runner/work/_temp/fdroid-env/bin/fdroid update",
+    "/Users/matteoflorea/actions-runner/_work/_temp/fdroid-env/bin/fdroid update",
     "--create-metadata",
     "--pretty",
     "--use-date-from-apk"
   ],
   "disabled": [],
-  "endTimestamp": 1797426036054,
+  "endTimestamp": 1797429411308,
   "failedBuilds": {},
   "fdroiddata": {
-    "commitId": "99cdc360630ec8528dd44ab25310625a8aa96ac8",
-    "isDirty": false,
-    "modifiedFiles": [],
-    "untrackedFiles": [
-      "config.yml",
+    "commitId": "eb9ed6d01e2f5b61df6482e25098c7ab752d4507",
+    "isDirty": true,
+    "modifiedFiles": [
       "repo/app.rodule_403.apk"
+    ],
+    "untrackedFiles": [
+      "config.yml"
     ]
   },
-  "jarsigner": "/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin/jarsigner",
-  "keytool": "/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin/keytool",
+  "jarsigner": "/Users/matteoflorea/actions-runner/_work/_tool/Java_Temurin-Hotspot_jdk/17.0.21-100000002/arm64/Contents/Home/bin/jarsigner",
+  "keytool": "/Users/matteoflorea/actions-runner/_work/_tool/Java_Temurin-Hotspot_jdk/17.0.21-100000002/arm64/Contents/Home/bin/keytool",
   "needsUpdate": [
     "app.rodule"
   ],
@@ -33,17 +33,17 @@
     "app.rodule"
   ],
   "stages": {
-    "archive_old_apks archive": 1797426029232,
-    "delete_disabled_builds": 1797426027824,
-    "index.make archive": 1797426029233,
-    "index.make repo": 1797426032718,
-    "prepare_apps archive": 1797426029233,
-    "prepare_apps repo": 1797426032717,
-    "process_apks": 1797426027824,
-    "read_added_date_from_all_apks": 1797426029232,
-    "remove_apks": 1797426029231,
-    "scan_repo_files": 1797426029230
+    "archive_old_apks archive": 1797429406692,
+    "delete_disabled_builds": 1797429405287,
+    "index.make archive": 1797429406693,
+    "index.make repo": 1797429409276,
+    "prepare_apps archive": 1797429406693,
+    "prepare_apps repo": 1797429409275,
+    "process_apks": 1797429405287,
+    "read_added_date_from_all_apks": 1797429406692,
+    "remove_apks": 1797429406691,
+    "scan_repo_files": 1797429406690
   },
-  "startTimestamp": 1797426027000,
+  "startTimestamp": 1797429405000,
   "subcommand": "update"
 }

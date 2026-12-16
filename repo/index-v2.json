@@ -9,12 +9,12 @@
     "icon": {
       "en-US": {
         "name": "/icons/icon.png",
-        "sha256": "1a1662a420883d636fefbcc5c052338dfb5b3fb31306ece5679c4db32ef77c9b",
-        "size": 948
+        "sha256": "194f63354e528515c5626737fb3eac28877d99f58b482b7f9b7a172d88ada3ba",
+        "size": 1111
       }
     },
     "address": "https://raw.githubusercontent.com/MatteoFX1/rodule-fdroid/main/repo",
-    "timestamp": 1797426032000,
+    "timestamp": 1797429409000,
     "categories": {
       "Time": {
         "name": {
@@ -26,7 +26,7 @@
   "packages": {
     "app.rodule": {
       "metadata": {
-        "added": 1796846524000,
+        "added": 1797017830000,
         "categories": [
           "Time"
         ],
@@ -45,11 +45,11 @@
         "preferredSigner": "6606888ae43994204660ebdf125d0bcc4fe7eb4f6cb3e78597acedec06dd24b7"
       },
       "versions": {
-        "f0cde925a85d2ed5c929e309254a2243e0469934ffaa229c5d743818e8d84780": {
+        "522a4d3ac4e4591476e4f18ea2eb140e5ef2751d11b6bc8ddedfff9a60fe4ba8": {
           "added": 1797426027000,
           "file": {
             "name": "/app.rodule_403.apk",
-            "sha256": "f0cde925a85d2ed5c929e309254a2243e0469934ffaa229c5d743818e8d84780",
+            "sha256": "522a4d3ac4e4591476e4f18ea2eb140e5ef2751d11b6bc8ddedfff9a60fe4ba8",
             "size": 3522817
           },
           "manifest": {
