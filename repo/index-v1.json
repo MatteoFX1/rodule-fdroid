@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797176986000,
+    "timestamp": 1797426032000,
     "version": 20002,
     "name": "RoDule",
     "icon": "icon.png",
@@ -17,18 +17,88 @@
       "categories": [
         "Time"
       ],
-      "suggestedVersionCode": "402",
+      "suggestedVersionCode": "403",
       "description": "RoDule reads your RoRo booking texts and turns them into shifts on their own:\nnew bookings, time or site changes and cancellations. It tells you when to\nleave so you arrive early, starts a timer at the shift start, and keeps a\nweekly log of paid hours.\n\nNo account and no server. Works without Google Play Services.",
       "license": "Proprietary",
       "name": "RoDule",
       "summary": "Agency booking texts turned into shifts, leave times and hours",
-      "added": 1796828117000,
+      "added": 1796846524000,
       "packageName": "app.rodule",
-      "lastUpdated": 1797176979000
+      "lastUpdated": 1797426027000
     }
   ],
   "packages": {
     "app.rodule": [
+      {
+        "added": 1797426027000,
+        "apkName": "app.rodule_403.apk",
+        "hash": "f0cde925a85d2ed5c929e309254a2243e0469934ffaa229c5d743818e8d84780",
+        "hashType": "sha256",
+        "minSdkVersion": 29,
+        "nativecode": [
+          "arm64-v8a",
+          "armeabi-v7a",
+          "x86",
+          "x86_64"
+        ],
+        "packageName": "app.rodule",
+        "sig": "dd0c6fb2372c4bc6032746e26ebe0ef7",
+        "signer": "6606888ae43994204660ebdf125d0bcc4fe7eb4f6cb3e78597acedec06dd24b7",
+        "size": 3522817,
+        "targetSdkVersion": 35,
+        "uses-permission": [
+          [
+            "android.permission.RECEIVE_SMS",
+            null
+          ],
+          [
+            "android.permission.READ_SMS",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.USE_EXACT_ALARM",
+            null
+          ],
+          [
+            "android.permission.SCHEDULE_EXACT_ALARM",
+            32
+          ],
+          [
+            "android.permission.RECEIVE_BOOT_COMPLETED",
+            null
+          ],
+          [
+            "android.permission.VIBRATE",
+            null
+          ],
+          [
+            "android.permission.ACCESS_FINE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_COARSE_LOCATION",
+            null
+          ],
+          [
+            "android.permission.ACCESS_BACKGROUND_LOCATION",
+            null
+          ],
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "app.rodule.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+            null
+          ]
+        ],
+        "versionCode": 403,
+        "versionName": "0.4.3"
+      },
       {
         "added": 1797176979000,
         "apkName": "app.rodule_402.apk",
@@ -168,76 +238,6 @@
         ],
         "versionCode": 401,
         "versionName": "0.4.1"
-      },
-      {
-        "added": 1796846524000,
-        "apkName": "app.rodule_400.apk",
-        "hash": "2ae89455b17c8c5570fbd80c8e1810aba15726848aaceebead20cc64232114ba",
-        "hashType": "sha256",
-        "minSdkVersion": 29,
-        "nativecode": [
-          "arm64-v8a",
-          "armeabi-v7a",
-          "x86",
-          "x86_64"
-        ],
-        "packageName": "app.rodule",
-        "sig": "dd0c6fb2372c4bc6032746e26ebe0ef7",
-        "signer": "6606888ae43994204660ebdf125d0bcc4fe7eb4f6cb3e78597acedec06dd24b7",
-        "size": 3506433,
-        "targetSdkVersion": 35,
-        "uses-permission": [
-          [
-            "android.permission.RECEIVE_SMS",
-            null
-          ],
-          [
-            "android.permission.READ_SMS",
-            null
-          ],
-          [
-            "android.permission.POST_NOTIFICATIONS",
-            null
-          ],
-          [
-            "android.permission.USE_EXACT_ALARM",
-            null
-          ],
-          [
-            "android.permission.SCHEDULE_EXACT_ALARM",
-            32
-          ],
-          [
-            "android.permission.RECEIVE_BOOT_COMPLETED",
-            null
-          ],
-          [
-            "android.permission.VIBRATE",
-            null
-          ],
-          [
-            "android.permission.ACCESS_FINE_LOCATION",
-            null
-          ],
-          [
-            "android.permission.ACCESS_COARSE_LOCATION",
-            null
-          ],
-          [
-            "android.permission.ACCESS_BACKGROUND_LOCATION",
-            null
-          ],
-          [
-            "android.permission.INTERNET",
-            null
-          ],
-          [
-            "app.rodule.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
-            null
-          ]
-        ],
-        "versionCode": 400,
-        "versionName": "0.4.0"
       }
     ]
   }
